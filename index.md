@@ -49,7 +49,7 @@ myst:
 
 ````{rst-class} head-button
 :::{container} buttons
-[¡Python de cero a Pro!](learning-path/index.md)
+[¡Aprende Python con nosotros!](https://tutor.python.pe)
 :::
 ````
 
