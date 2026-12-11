@@ -36,12 +36,12 @@ jobs:
 
       - name: Install Dependencies
         run: |
-          uv sync
+          uv sync --python 3.13
           npm install
 
       - name: Build Blog
         run: |
-          uv run poe build
+          uv run --python 3.13 poe build
 
       - name: Publish to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
